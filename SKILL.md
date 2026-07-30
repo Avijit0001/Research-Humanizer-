@@ -2,7 +2,7 @@
 name: humanizer
 version: 1.0.0
 author: Avijit Paul
-github: your-github-handle
+github: https://github.com/Avijit0001
 description: |
   Remove signs of AI-generated writing from text. Use when editing or reviewing
   text to make it sound more natural and human-written. Based on Wikipedia's
